@@ -1,0 +1,6 @@
+John Doe
+
+AI/ML Engineer with 3 years of experience in Python, Machine Learning,
+FastAPI, SQL, TensorFlow, Docker, and AWS.
+
+Worked on NLP applications and resume screening systems.
